@@ -8,4 +8,4 @@
 * 22000520학번 이성규 학부생
  [[Github Repository]](https://github.com/Lee-SungKyu/22000520.git)
 * 22000074학번 김민석 학부생
- [[Github Repository]]()
+ [[Github Repository]](https://github.com/ymail8372/22000074.git)
