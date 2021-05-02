@@ -4,8 +4,11 @@
 ## 기능
 * CRUD
 * Save/Load
+* List
+* Select
 * Search Room Info
 * Search Bed Count
+* Search Head Count
 * Search Empty Room
 * Search Reservation Name
 
