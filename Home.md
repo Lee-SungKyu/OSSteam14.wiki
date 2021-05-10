@@ -5,7 +5,6 @@
 * CRUD
 * Save/Load
 * List
-* Select
 * Search Room Info
 * Search Bed Count
 * Search Head Count
