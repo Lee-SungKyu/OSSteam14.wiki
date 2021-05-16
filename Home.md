@@ -3,7 +3,7 @@
 
 ## 기능
 * Create Reservation
-<결과 이미지>![screenshots/create.JPG](screenshots/create.JPG)
+![create](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/create.JPG)
 * Read Reservation
 <결과 이미지>
 * Update Reservation
