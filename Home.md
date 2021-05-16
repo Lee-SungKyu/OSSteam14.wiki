@@ -3,7 +3,7 @@
 
 ## 기능
 * Create Reservation
-<결과 이미지>
+<결과 이미지>![screenshots/create.JPG](screenshots/create.JPG)
 * Read Reservation
 <결과 이미지>
 * Update Reservation
