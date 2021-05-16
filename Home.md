@@ -2,8 +2,7 @@
 * 호텔 예약 및 관리 시스템
 
 ## 기능
-* Create Reservation
-![create](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/create.JPG)
+* Create Reservation [https://github.com/Lee-SungKyu/OSSteam14/wiki/Create-Reservation](create)
 
 * Read / List Reservation
 ![read](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/read.JPG)
