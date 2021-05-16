@@ -4,28 +4,26 @@
 ## 기능
 * Create Reservation
 ![create](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/create.JPG)
-* Read Reservation
-<결과 이미지>
+* Read / List Reservation
+![read](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/read.JPG)
 * Update Reservation
-<결과 이미지>
+![update](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/update.JPG)
 * Delete Reservation
-<결과 이미지>
+![delete](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/delete.JPG)
 * Save
-<결과 이미지>
+![save](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/save.JPG)
 * Load
-<결과 이미지>
-* List
-<결과 이미지>
+![load](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/load.JPG)
 * Search Room Info
-<결과 이미지>
+![saerch_room_info](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_room_info.JPG)
 * Search Bed Count
-<결과 이미지>
+![search_bed_count](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_bed_count.JPG)
 * Search Head Count
-<결과 이미지>
+![search_head_count](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_head_count.JPG)
 * Search Empty Room
-<결과 이미지>
+![search_empty_room](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_empty_room.JPG)
 * Search Reservation Name
-<결과 이미지>
+![search_name](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_name.JPG)
 
 ## 개발자
 * 22000520학번 이성규 학부생
