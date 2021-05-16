@@ -1,1 +1,1 @@
-.
+![read](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/read.JPG)
