@@ -1,1 +1,1 @@
-.
+![load](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/load.JPG)
