@@ -4,7 +4,7 @@
 ## 기능
 * [Create Reservation](https://github.com/Lee-SungKyu/OSSteam14/wiki/Create-Reservation)
 
-* [Read / List Reservation]
+* [Read / List Reservation](https://github.com/Lee-SungKyu/OSSteam14/wiki/Read---List-Reservation)
 
 * [Update Reservation](https://github.com/Lee-SungKyu/OSSteam14/wiki/Update-Reservation)
 
