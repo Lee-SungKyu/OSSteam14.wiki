@@ -6,23 +6,23 @@
 
 * [Read / List Reservation]
 
-* [Update Reservation]
+* [Update Reservation](https://github.com/Lee-SungKyu/OSSteam14/wiki/Update-Reservation)
 
-* [Delete Reservation]
+* [Delete Reservation](https://github.com/Lee-SungKyu/OSSteam14/wiki/Delete-Reservation)
 
-* [Save]
+* [Save](https://github.com/Lee-SungKyu/OSSteam14/wiki/Save)
 
-* [Load]
+* [Load](https://github.com/Lee-SungKyu/OSSteam14/wiki/Load)
 
-* [Search Room Info]
+* [Search Room Info](https://github.com/Lee-SungKyu/OSSteam14/wiki/Search-Room-Information)
 
-* [Search Bed Count]
+* [Search Bed Count](https://github.com/Lee-SungKyu/OSSteam14/wiki/Search-Bed-Count)
 
-* [Search Head Count]
+* [Search Head Count](https://github.com/Lee-SungKyu/OSSteam14/wiki/Search-Head-Count)
 
-* [Search Empty Room]
+* [Search Empty Room](https://github.com/Lee-SungKyu/OSSteam14/wiki/Search-Empty-Room)
 
-* [Search Reservation Name]
+* [Search Reservation Name](https://github.com/Lee-SungKyu/OSSteam14/wiki/Search-Reservation-Name)
 
 ## 개발자
 * 22000520학번 이성규 학부생
