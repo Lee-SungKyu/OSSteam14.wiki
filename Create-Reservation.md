@@ -1,1 +1,1 @@
-![create](![create](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/create.JPG))
+![create](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/create.JPG)
