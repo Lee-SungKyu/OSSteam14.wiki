@@ -1,1 +1,1 @@
-.
+![search_empty_room](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_empty_room.JPG)
