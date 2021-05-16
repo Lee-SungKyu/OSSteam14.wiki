@@ -5,43 +5,24 @@
 * [Create Reservation](https://github.com/Lee-SungKyu/OSSteam14/wiki/Create-Reservation)
 
 * [Read / List Reservation]
-![read](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/read.JPG)
 
-* Update Reservation
+* [Update Reservation]
 
-![update](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/update.JPG)
+* [Delete Reservation]
 
-* Delete Reservation
+* [Save]
 
-![delete](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/delete.JPG)
+* [Load]
 
-* Save
+* [Search Room Info]
 
-![save](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/save.JPG)
+* [Search Bed Count]
 
-* Load
+* [Search Head Count]
 
-![load](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/load.JPG)
+* [Search Empty Room]
 
-* Search Room Info
-
-![saerch_room_info](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_room_info.JPG)
-
-* Search Bed Count
-
-![search_bed_count](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_bed_count.JPG)
-
-* Search Head Count
-
-![search_head_count](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_head_count.JPG)
-
-* Search Empty Room
-
-![search_empty_room](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_empty_room.JPG)
-
-* Search Reservation Name
-
-![search_name](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_name.JPG)
+* [Search Reservation Name]
 
 ## 개발자
 * 22000520학번 이성규 학부생
