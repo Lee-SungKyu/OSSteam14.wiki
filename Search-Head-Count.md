@@ -1,1 +1,1 @@
-.
+![search_head_count](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_head_count.JPG)
