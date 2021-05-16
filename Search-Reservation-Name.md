@@ -1,1 +1,1 @@
-,
+![search_name](https://github.com/Lee-SungKyu/OSSteam14/blob/main/screenshots/search_name.JPG)
